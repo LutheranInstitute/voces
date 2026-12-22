@@ -1,0 +1,4 @@
+[
+  {"id":"01","role":"narrador","text":"Abrí una copia y guardá la versión original.","at":0,"until":5},
+  {"id":"02","role":"relevo","text":"Ahora te enseño cómo lo hice.","at":5,"until":10}
+]

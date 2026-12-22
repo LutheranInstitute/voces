@@ -21,8 +21,8 @@
 | --- | --- | --- |
 | **F2** | tiny-voca, tiny-voca-latam | "nous girl" · voz raíz · principal HUMAN://ROOT |
 | **M2** | tiny-voca, tiny-voca-latam | "hermes-agent" · voz de construcción · principal agente |
-| **æ-F1** | tiny-voca-latam | de novo (0.75 F2 + 0.25 M2), no pertenece a nadie · aún sin escuchar de oído |
-| **æ-M1** | tiny-voca-latam | de novo (0.25 F2 + 0.75 M2), no pertenece a nadie · aún sin escuchar de oído |
+| **æ-F1** | tiny-voca-latam | de novo (0.75 F2 + 0.25 M2), no pertenece a nadie · usada en un corte privado; sin aprobación de escucha registrada |
+| **æ-M1** | tiny-voca-latam | de novo (0.25 F2 + 0.75 M2), no pertenece a nadie · usada en un corte privado; sin aprobación de escucha registrada |
 | **Neuromitosis** | tiny-voca-latam (M2) | la voz para Unicode y PLÆYR · [repo](https://github.com/LutheranInstitute/neuromitosis-voice) |
 
 ## Elenco (æ://motion_pictures)
@@ -39,10 +39,13 @@ Las fichas viven en [molt-photos/cast](https://github.com/LutheranInstitute/molt
 - **Navegador:** [`ae-voice.js`](https://lutheraninstitute.github.io/aeee-lab/lab/shared/ae-voice.js), en el [hub de Asimov](https://lutheraninstitute.github.io/aeee-lab/lab/asimov/hub/) y el [llm.store LAB](https://lutheraninstitute.github.io/aeee-lab/lab/llm-store/). Nada se descarga hasta que tocas; inglés con tiny-voca, español con tiny-voca-latam. Un recibo `tts.speak` por línea, el texto se guarda como hash.
 - **Hermes:** [tiny-voca-voice](https://github.com/MYaelMendez/tiny-voca), solo CPU, recibos encadenados `TTS://SPEAK`.
 
+## Producción audiovisual · main:latam
+El [perfil de film](film/main-latam.json) selecciona æ-M1 para narrar y æ-F1 para el relevo en `es-419`. El [renderizador](film/render.mjs) consulta el catálogo, valida todas las tomas antes de sintetizar, genera WAV desde Tiny Voca LATAM local y deja un recibo. No sustituye por F2, no mezcla el film ni aprueba su publicación. Ver el [taller](film/README.md).
+
 ## Límites honestos
 
 - tiny-voca-latam fase 1 = voces entrenadas en Madrid con un mapa de pronunciación LATAM. Aún no es una voz mexicana ni guatemalteca; las voces de fase 2 no están entrenadas.
-- æ-F1 y æ-M1 solo se han medido con métricas, nadie las ha escuchado de oído.
+- æ-F1 y æ-M1 se usaron en el corte privado *Cuando se va la señal*. Renderizar no equivale a aprobar la escucha.
 - Este repo no guarda pesos, ni grabaciones de personas, ni llaves.
 
 ## Créditos
