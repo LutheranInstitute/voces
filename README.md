@@ -21,8 +21,8 @@
 | --- | --- | --- |
 | **F2** | tiny-voca, tiny-voca-latam | "nous girl" · root voice · principal HUMAN://ROOT |
 | **M2** | tiny-voca, tiny-voca-latam | "hermes-agent" · build voice · principal agent |
-| **æ-F1** | tiny-voca-latam | de novo (0.75 F2 + 0.25 M2), belongs to no person · not yet heard by ear |
-| **æ-M1** | tiny-voca-latam | de novo (0.25 F2 + 0.75 M2), belongs to no person · not yet heard by ear |
+| **æ-F1** | tiny-voca-latam | de novo (0.75 F2 + 0.25 M2), belongs to no person · used in a private cut; no listening approval recorded |
+| **æ-M1** | tiny-voca-latam | de novo (0.25 F2 + 0.75 M2), belongs to no person · used in a private cut; no listening approval recorded |
 | **Neuromitosis** | tiny-voca-latam (M2) | the voice for Unicode and PLÆYR · [repo](https://github.com/LutheranInstitute/neuromitosis-voice) |
 
 ## Cast (æ://motion_pictures)
@@ -39,10 +39,13 @@ Sheets live in [molt-photos/cast](https://github.com/LutheranInstitute/molt-phot
 - **Browser:** [`ae-voice.js`](https://lutheraninstitute.github.io/aeee-lab/lab/shared/ae-voice.js), used by the [Asimov hub](https://lutheraninstitute.github.io/aeee-lab/lab/asimov/hub/) and the [llm.store LAB](https://lutheraninstitute.github.io/aeee-lab/lab/llm-store/). Nothing downloads until you tap; English uses tiny-voca, Spanish uses tiny-voca-latam. One `tts.speak` receipt per line, text kept as a hash.
 - **Hermes:** [tiny-voca-voice](https://github.com/MYaelMendez/tiny-voca), CPU only, `TTS://SPEAK` hash-chained receipts.
 
+## Film production · main:latam
+The [film profile](film/main-latam.json) selects æ-M1 for narration and æ-F1 for the handoff in `es-419`. The [runner](film/render.mjs) reads the registry, validates the entire cue sheet before synthesis, renders WAV stems from a local Tiny Voca LATAM checkout, and writes a receipt. It never substitutes F2, mixes a film, or approves publication. See the [workshop](film/README.md).
+
 ## Honest limits
 
 - tiny-voca-latam phase 1 = Madrid-trained voices with a LATAM pronunciation map. It is not a Mexican or Guatemalan voice yet; phase 2 voices are not trained.
-- æ-F1 and æ-M1 have only been checked by metrics, not listened to by ear.
+- æ-F1 and æ-M1 were rendered for the private cut *Cuando se va la señal*. Rendering is not listening approval.
 - This repo holds no weights, no recordings of people, no keys.
 
 ## Credits

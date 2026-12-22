@@ -1,0 +1,7 @@
+{
+  "schema": "ae.film.voice/1",
+  "engine": "tiny-voca-latam",
+  "renderer_revision": "be591607d6e802744782d962442f9b9f1c6785c7",
+  "locale": "es-419",
+  "roles": { "narrador": "ae-M1", "relevo": "ae-F1" }
+}
