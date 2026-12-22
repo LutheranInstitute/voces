@@ -21,8 +21,8 @@
 | --- | --- | --- |
 | **F2** | tiny-voca, tiny-voca-latam | "nous girl" · root voice · principal HUMAN://ROOT |
 | **M2** | tiny-voca, tiny-voca-latam | "hermes-agent" · build voice · principal agent |
-| **æ-F1** | tiny-voca-latam | de novo (0.75 F2 + 0.25 M2), belongs to no person · used in a private cut; no listening approval recorded |
-| **æ-M1** | tiny-voca-latam | de novo (0.25 F2 + 0.75 M2), belongs to no person · used in a private cut; no listening approval recorded |
+| **æ-F1** | tiny-voca-latam | de novo (0.75 F2 + 0.25 M2), belongs to no person · heard and approved by Yæl in the 34 s private mix (2026-12-21) |
+| **æ-M1** | tiny-voca-latam | de novo (0.25 F2 + 0.75 M2), belongs to no person · heard and approved by Yæl in the 34 s private mix (2026-12-21) |
 | **Neuromitosis** | tiny-voca-latam (M2) | the voice for Unicode and PLÆYR · [repo](https://github.com/LutheranInstitute/neuromitosis-voice) |
 
 ## Cast (æ://motion_pictures)
@@ -45,7 +45,7 @@ The [film profile](film/main-latam.json) selects æ-M1 for narration and æ-F1 f
 ## Honest limits
 
 - tiny-voca-latam phase 1 = Madrid-trained voices with a LATAM pronunciation map. It is not a Mexican or Guatemalan voice yet; phase 2 voices are not trained.
-- æ-F1 and æ-M1 were rendered for the private cut *Cuando se va la señal*. Rendering is not listening approval.
+- æ-F1 and æ-M1 were heard and approved by Yæl on 2026-12-21 in the 34 s mix of *Cuando se va la señal*. The cut stays private.
 - This repo holds no weights, no recordings of people, no keys.
 
 ## Credits

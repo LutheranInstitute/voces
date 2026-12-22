@@ -21,9 +21,9 @@
   {"id": "F2", "engine": ["tiny-voca", "tiny-voca-latam"], "kind": "built-in synthetic speaker", "identity": {"name": "nous girl", "role": "root voice", "principal": "HUMAN://ROOT", "compute_layer": "human-intent"}},
   {"id": "M2", "engine": ["tiny-voca", "tiny-voca-latam"], "kind": "built-in synthetic speaker", "identity": {"name": "hermes-agent", "role": "build voice", "principal": "agent", "compute_layer": "agent-runtime"}},
   {"id": "ae-F1", "label": "æ-F1 · voz de novo (mujer)", "engine": ["tiny-voca-latam"], "kind": "de novo: 0.75 F2 + 0.25 M2 rows, belongs to no person",
-   "recipe": "https://github.com/LutheranInstitute/tiny-voca-latam/blob/main/voices/denovo/ae-F1.json", "listened_by_ear": false, "film_evidence": {"status": "rendered_in_private_cut", "title": "Cuando se va la señal", "listening_approval": "not_recorded"}},
+   "recipe": "https://github.com/LutheranInstitute/tiny-voca-latam/blob/main/voices/denovo/ae-F1.json", "listened_by_ear": true, "film_evidence": {"status": "rendered_in_private_cut", "title": "Cuando se va la señal", "listening_approval": "approved_by_principal", "approved": "2026-12-21", "approved_cut": "34 s mix, private"}},
   {"id": "ae-M1", "label": "æ-M1 · voz de novo (hombre)", "engine": ["tiny-voca-latam"], "kind": "de novo: 0.25 F2 + 0.75 M2 rows, belongs to no person",
-   "recipe": "https://github.com/LutheranInstitute/tiny-voca-latam/blob/main/voices/denovo/ae-M1.json", "listened_by_ear": false, "film_evidence": {"status": "rendered_in_private_cut", "title": "Cuando se va la señal", "listening_approval": "not_recorded"}},
+   "recipe": "https://github.com/LutheranInstitute/tiny-voca-latam/blob/main/voices/denovo/ae-M1.json", "listened_by_ear": true, "film_evidence": {"status": "rendered_in_private_cut", "title": "Cuando se va la señal", "listening_approval": "approved_by_principal", "approved": "2026-12-21", "approved_cut": "34 s mix, private"}},
   {"id": "neuromitosis", "label": "Neuromitosis · la voz para Unicode y PLÆYR", "engine": ["tiny-voca-latam"], "base_voice": "M2",
    "repo": "https://github.com/LutheranInstitute/neuromitosis-voice"}
  ],

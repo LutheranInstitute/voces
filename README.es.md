@@ -21,8 +21,8 @@
 | --- | --- | --- |
 | **F2** | tiny-voca, tiny-voca-latam | "nous girl" · voz raíz · principal HUMAN://ROOT |
 | **M2** | tiny-voca, tiny-voca-latam | "hermes-agent" · voz de construcción · principal agente |
-| **æ-F1** | tiny-voca-latam | de novo (0.75 F2 + 0.25 M2), no pertenece a nadie · usada en un corte privado; sin aprobación de escucha registrada |
-| **æ-M1** | tiny-voca-latam | de novo (0.25 F2 + 0.75 M2), no pertenece a nadie · usada en un corte privado; sin aprobación de escucha registrada |
+| **æ-F1** | tiny-voca-latam | de novo (0.75 F2 + 0.25 M2), no pertenece a nadie · escuchada y aprobada por Yæl en la mezcla privada de 34 s (2026-12-21) |
+| **æ-M1** | tiny-voca-latam | de novo (0.25 F2 + 0.75 M2), no pertenece a nadie · escuchada y aprobada por Yæl en la mezcla privada de 34 s (2026-12-21) |
 | **Neuromitosis** | tiny-voca-latam (M2) | la voz para Unicode y PLÆYR · [repo](https://github.com/LutheranInstitute/neuromitosis-voice) |
 
 ## Elenco (æ://motion_pictures)
@@ -45,7 +45,7 @@ El [perfil de film](film/main-latam.json) selecciona æ-M1 para narrar y æ-F1 p
 ## Límites honestos
 
 - tiny-voca-latam fase 1 = voces entrenadas en Madrid con un mapa de pronunciación LATAM. Aún no es una voz mexicana ni guatemalteca; las voces de fase 2 no están entrenadas.
-- æ-F1 y æ-M1 se usaron en el corte privado *Cuando se va la señal*. Renderizar no equivale a aprobar la escucha.
+- Yæl escuchó y aprobó æ-F1 y æ-M1 el 2026-12-21 en la mezcla de 34 s de *Cuando se va la señal*. El corte sigue privado.
 - Este repo no guarda pesos, ni grabaciones de personas, ni llaves.
 
 ## Créditos
