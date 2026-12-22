@@ -1,0 +1,40 @@
+{
+ "format": "ae.voices/0.1",
+ "updated": "2026-12-21",
+ "rule": "Ninguna voz se clona sin permiso de la persona. No person's voice is cloned without their consent.",
+ "authority": "Identity does not transfer authority: HUMAN://ROOT.",
+ "engines": [
+  {"id": "tiny-voca", "lang": ["en"], "params": "4.5M", "license": "Apache-2.0",
+   "model": "https://huggingface.co/n4ze3m/tiny-voca", "revision": "5fe06641d0afecb3c04bc9faca2cf64d9b2b1600",
+   "sha256": {"onnx/model.onnx": "fe6d918791a15b82e37465981d7f27a070e46b46635e5a3482fc8dff87a1ae46", "gguf/tiny-voca-js.gguf": "8436ad1c9b57c3533c925588a1b3563f906079a89c081ac0bec9f31ad6e28653"},
+   "credit": "Voice: tiny-voca by n4ze3m (Apache-2.0) · dizione · packaged by MYaelMendez/tiny-voca"},
+  {"id": "tiny-voca-latam", "lang": ["es-419", "es-ES"], "params": "4.5M", "license": "GPL-3.0-or-later (front end) · Apache-2.0 (tiny-voca-es model)",
+   "model": "https://huggingface.co/marcosmaceo/tiny-voca-es", "revision": "9898eaef9b245d7a5240156eed919ee1bd2a9b84",
+   "sha256": {"tiny-voca-es.onnx": "b4a9ca3becb9c7e6138c96ca8f7dceae760ccccf9305fbea9a6990667ff23a6c"},
+   "repo": "https://github.com/LutheranInstitute/tiny-voca-latam", "demo": "https://lutheraninstitute.github.io/tiny-voca-latam/web/",
+   "phase": "1: Madrid-trained voices with a LATAM pronunciation map (seseo, yeísmo, Mesoamerican x). Not yet a Mexican or Guatemalan voice.",
+   "credit": "Voz es-419: tiny-voca-es (marcosmaceo, Apache-2.0) · front end LATAM tiny-voca-latam (GPL-3.0) · eSpeak NG 1.52.0 (GPL-3.0)"},
+  {"id": "chimera", "lang": ["en", "ipa"], "kind": "physical-modeling synthesizer (Rust/WASM, simulated airway, no samples)",
+   "repo": "https://github.com/MYaelMendez/chimera-vocal-synth", "status": "listed; not wired into the æ LAB"}
+ ],
+ "voices": [
+  {"id": "F2", "engine": ["tiny-voca", "tiny-voca-latam"], "kind": "built-in synthetic speaker", "identity": {"name": "nous girl", "role": "root voice", "principal": "HUMAN://ROOT", "compute_layer": "human-intent"}},
+  {"id": "M2", "engine": ["tiny-voca", "tiny-voca-latam"], "kind": "built-in synthetic speaker", "identity": {"name": "hermes-agent", "role": "build voice", "principal": "agent", "compute_layer": "agent-runtime"}},
+  {"id": "ae-F1", "label": "æ-F1 · voz de novo (mujer)", "engine": ["tiny-voca-latam"], "kind": "de novo: 0.75 F2 + 0.25 M2 rows, belongs to no person",
+   "recipe": "https://github.com/LutheranInstitute/tiny-voca-latam/blob/main/voices/denovo/ae-F1.json", "listened_by_ear": false},
+  {"id": "ae-M1", "label": "æ-M1 · voz de novo (hombre)", "engine": ["tiny-voca-latam"], "kind": "de novo: 0.25 F2 + 0.75 M2 rows, belongs to no person",
+   "recipe": "https://github.com/LutheranInstitute/tiny-voca-latam/blob/main/voices/denovo/ae-M1.json", "listened_by_ear": false},
+  {"id": "neuromitosis", "label": "Neuromitosis · la voz para Unicode y PLÆYR", "engine": ["tiny-voca-latam"], "base_voice": "M2",
+   "repo": "https://github.com/LutheranInstitute/neuromitosis-voice"}
+ ],
+ "cast": [
+  {"character": "wætz", "role": "voz raíz · la idea", "es-419": "tiny-voca-latam M2 +2.0", "since": "elenco-es", "sheet": "https://github.com/LutheranInstitute/molt-photos/blob/main/cast/waetz.json"},
+  {"character": "Asimov", "role": "voz de construcción · el plan", "es-419": "tiny-voca-latam F2 −1.5", "since": "elenco-es", "sheet": "https://github.com/LutheranInstitute/molt-photos/blob/main/cast/asimov.json",
+   "credit": "Modelo: Asimov 1 © Menlo Research · CERN-OHL-S-2.0 · github.com/menloresearch/asimov-1 (sprites renderizados del modelo sin modificar)"}
+ ],
+ "runtimes": [
+  {"id": "ae-voice", "where": "https://lutheraninstitute.github.io/aeee-lab/lab/shared/ae-voice.js", "what": "browser, tap to enable; en = tiny-voca, es = tiny-voca-latam (ae-voice-es.js); receipt tts.speak per line"},
+  {"id": "tiny-voca-voice", "where": "https://github.com/MYaelMendez/tiny-voca", "what": "Hermes provider, CPU, TTS://SPEAK hash-chained receipts, identity.json"}
+ ],
+ "not_here": ["model weights", "recordings of people", "keys or tokens"]
+}
